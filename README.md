@@ -1,12 +1,12 @@
 # Hi there, I am Parvej Husen Talukder!
 
-**Jr. Full Stack Developer • Competitive Programmer • Poet & Creator**
+**Full Stack Developer • Competitive Programmer • Poet & Creator**
 
 Sylhet, Bangladesh | +8801716884927 | [mail@parvejhusentalukder.com](mailto:mail@parvejhusentalukder.com) | [Portfolio](https://dev.parvejhusentalukder.com)
 
 ## Career Objective
 
-CSE undergraduate and Junior Full Stack Developer with hands-on experience in Next.js, React.js, Node.js, Express.js, and MongoDB, focused on building practical, reliable web applications and eager to learn from experienced engineers while contributing to a collaborative development team.
+CSE undergraduate and Full Stack Developer with hands-on experience in Next.js, React.js, Node.js, Express.js, and MongoDB, focused on building practical, reliable web applications and eager to learn from experienced engineers while contributing to a collaborative development team.
 
 ## Technical & Soft Skills
 
