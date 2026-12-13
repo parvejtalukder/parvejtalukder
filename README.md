@@ -43,7 +43,7 @@ AI-powered applications · LLM integrations · Agentic workflows · System Desig
 
 ---
 
-## 💻 Featured Projects
+## Featured Projects
 ### 1. LexFlow — Law Firm Case & Financial Management
 A full-stack application designed to centralize legal casework and financial operations.
 - Caseworker onboarding and approval workflows.
