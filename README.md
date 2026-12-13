@@ -178,9 +178,8 @@ An award-winning children's poet and creative writer. Recipient of the Jagrata L
 
 ## GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=parvejtalukder&show_icons=true&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=parvejtalukder&layout=compact&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=parvejtalukder&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&count_private=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=parvejtalukder&layout=compact&hide_border=true&count_private=true)
 
 ---
 
